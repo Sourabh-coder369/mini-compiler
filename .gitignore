@@ -1,0 +1,17 @@
+# Binaries
+*.exe
+*.o
+*.obj
+
+# Generated source files (they should be rebuilt locally)
+PE1/lexer_parser/generated/
+PE1/standalone_lexer/generated/
+PE3_PE4_PE5/generated/
+
+# Header file copies
+PE3_PE4_PE5/src/parser.tab.h
+
+# OS and VS Code files
+.vscode/
+.DS_Store
+Thumbs.db
