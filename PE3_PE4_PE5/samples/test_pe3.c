@@ -21,6 +21,7 @@ int main() {
     double result;
     char ch = 'A';
     extern int externalVar;
+    int d=a+b+c;
     register int counter = 0;
     
     {

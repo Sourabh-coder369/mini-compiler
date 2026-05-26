@@ -2,10 +2,10 @@
 
 int main() {
     int a = 5;
-    float b = 3.14;
+    float b=3.14;
     
     /* Undeclared variable error */
-    x = a + 1;
+    int x = a + 1;
     
     /* Type mismatch warning (int vs float) */
     a = a + b;

@@ -273,6 +273,7 @@ ASTNode *ast_make_assign(const char *name, ASTNode *rhs) {
     ASTNode *n = ast_alloc();
     n->type = AST_ASSIGN;
     snprintf(n->name, MAX_NAME_LEN, "%s", name);
+    n->left = ast_make_id(name);
     n->right = rhs;
     return n;
 }
@@ -336,7 +337,7 @@ static void ast_node_label(ASTNode *node, char *buf, int bufsize) {
             snprintf(buf, bufsize, "neg");
             break;
         case AST_ASSIGN:
-            snprintf(buf, bufsize, "= %s", node->name);
+            snprintf(buf, bufsize, "=");
             break;
     }
 }

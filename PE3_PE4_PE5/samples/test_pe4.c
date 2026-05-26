@@ -5,9 +5,9 @@ int main() {
     int a = 5;
     int b = 8;
     int c = 9;
-    int d;
+    int result;
     
-    d = a + b * c;
+    result = c - a / b;
     
     /* Also test undeclared variable error */
     /* Uncomment next line to see error: */
